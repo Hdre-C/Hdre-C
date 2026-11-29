@@ -9,7 +9,7 @@ My portfolio highlights hands-on cybersecurity projects focused on vulnerability
 
 ## 🚨 Threat Hunting and Security Operations
 
-- **[Live-Exposed-Honeypot - Azure)](https://github.com/Hdre-C)** 
+- **[Live-Exposed-Honeypot - Azure](https://github.com/Hdre-C)** 
 
 <hr/>
 
