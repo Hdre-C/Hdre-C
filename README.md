@@ -4,12 +4,12 @@ My portfolio highlights hands-on cybersecurity projects focused on vulnerability
 
 ## ⚠️ Vulnerability Management Projects
 
-- **[Vulnerability Management Program — Tenable & Azure](https://github.com/Hdre-C)** (UPS)
+- **[Vulnerability Management Program — Tenable & Azure](https://github.com/Hdre-C)**
 - **[Programmatic Vulnerability Remediations (PowerShell, BASH, & Shell Commands)](https://github.com/Hdre-C)** (UPS)
 
 ## 🚨 Threat Hunting and Security Operations
 
-- **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/Hdre-C)** (UPS)
+- **[Live-Exposed-Honeypot - Azure)](https://github.com/Hdre-C)** 
 
 <hr/>
 
