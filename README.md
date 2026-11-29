@@ -1,4 +1,4 @@
-# <a href="https://www.linkedin.com/in/hder-ch-32b49a213/">Haider Chohan's</a> IT and Cybersecurity Project Portfolio 🔐
+# <a href="https://www.linkedin.com/in/hder-ch-32b49a213/">Haider Chohan's</a> Cybersecurity Project Portfolio 🔐
 
 My portfolio highlights hands-on cybersecurity projects focused on vulnerability management, threat detection, and security operations at an enterprise level. Each project demonstrates practical skills and real-world scenarios.
 
