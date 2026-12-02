@@ -1,6 +1,6 @@
 # Haider Chohan | Cybersecurity Project Portfolio
 
-I am a Computer Science student with an interest in security engineering, threat detection, vulnerability management, and cloud security.
+I am a Computer Science student with a strong interest in cybersecurity, with a focus on security operations and vulnerability management.
 
 My portfolio focuses on hands-on cybersecurity projects that demonstrate security monitoring, investigation, risk assessment, remediation, and security automation in cloud-based lab environments.
 
