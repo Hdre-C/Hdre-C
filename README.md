@@ -1,4 +1,4 @@
-# Haider Chohan | Cybersecurity Project Portfolio
+# <a href="https://www.linkedin.com/in/hder-ch-32b49a213/">Haider Chohan's</a> | Cybersecurity Project Portfolio
 
 I am a Computer Science student with a strong interest in cybersecurity, with a focus on security operations and vulnerability management.
 
