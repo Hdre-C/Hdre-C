@@ -1,8 +1,8 @@
 # <a href="https://www.linkedin.com/in/hder-ch-32b49a213/">Haider Chohan's</a> | Cybersecurity Project Portfolio
 
-I am a Computer Science student with a strong interest in cybersecurity, with a focus on security operations and vulnerability management.
+I am a Computer Science student with a strong interest in cybersecurity, particularly security operations and vulnerability management. 
 
-My portfolio focuses on hands-on cybersecurity projects that demonstrate security monitoring, investigation, risk assessment, remediation, and security automation in cloud-based lab environments.
+My portfolio demonstrates hands-on experience through practical cybersecurity projects in cloud-based lab environments.
 
 ## Technical Skills
 
@@ -16,36 +16,17 @@ My portfolio focuses on hands-on cybersecurity projects that demonstrate securit
 
 ## Cybersecurity Projects
 
-### Vulnerability Management
+### [Vulnerability Management Program — Tenable & Azure](https://github.com/Hdre-C/Vulnerability-Management-Program-Tenable-Azure)
 
-**[Vulnerability Management Program — Tenable & Azure](https://github.com/Hdre-C/Vulnerability-Management-Program-Tenable-Azure)**
+Simulated an enterprise vulnerability management program to identify and remediate security weaknesses.
 
-Developed a simulated vulnerability management program covering policy development, authenticated scanning, vulnerability prioritization, and remediation planning for an Azure-hosted Windows Server.
+### [Live-Exposed Honeypot — Microsoft Azure](https://github.com/Hdre-C/Live-Exposed-Honeypot)
 
-- Vulnerability assessment and risk prioritization
-- Windows security configuration and remediation
-- Remediation validation methodology
-- Vulnerability management policies and change control
+Deployed a cloud-based honeypot to investigate and respond to real-world cyberattacks.
 
-### Threat Hunting & Security Operations
+### [Microsoft Sentinel — KQL Workbooks](https://github.com/Hdre-C/Microsoft-Sentinel-KQL-Workbooks)
 
-**[Live-Exposed Honeypot — Microsoft Azure](https://github.com/Hdre-C/Live-Exposed-Honeypot)**
-
-Built a cloud-based honeypot to capture external attacker activity and investigate security events using endpoint and database telemetry.
-
-- Azure infrastructure and network security
-- Log ingestion and detection engineering
-- Attacker behavior analysis using KQL
-- Incident response methodology
-
-**[Microsoft Sentinel — KQL Workbooks](https://github.com/Hdre-C/Microsoft-Sentinel-KQL-Workbooks)**
-
-Developed security workbooks to investigate suspicious inbound authentication and outbound network activity across Azure virtual machines.
-
-- KQL-based threat hunting
-- Authentication and network traffic analysis
-- Endpoint activity correlation
-- Suspicious process and persistence investigation
+Developed security workbooks to detect and investigate suspicious activity using KQL.
 
 ## Connect With Me
 
